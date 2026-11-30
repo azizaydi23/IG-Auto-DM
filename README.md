@@ -1,11 +1,9 @@
-# Sysy IG Auto-DM — A ManyChat alternative on Cloudflare Workers and Meta's official API
+# IG Auto-DM — A ManyChat alternative on Cloudflare Workers and Meta's official API
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Meta Official API](https://img.shields.io/badge/API-Meta%20Graph%20v26.0-1877F2.svg)](#)
 
 An open-source cloud system that responds to Instagram comments and sends private messages, including a **generic template card with a button** when appropriate. It can run around the clock without your computer, subject to Cloudflare plan limits. Rules are managed through **Google Sheets**, without changing code or requiring a `media_id` for every new Reel.
-
-For a detailed step-by-step guide, troubleshooting prompt, and comparison, see the [original Arabic-language guide](https://www.prceg.com/2026/11/instagram-auto-dm.html).
 
 ---
 
